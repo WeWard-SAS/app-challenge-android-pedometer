@@ -2,7 +2,7 @@
 
 ## Overview
 
-Build a step counting application for Android using React Native that displays steps and fitness metrics. This challenge focuses on your ability to create native modules using Native Modules and integrate with Android's Mobile Recording API.
+Build a step counting application for Android using React Native that displays steps and fitness metrics. This challenge focuses on your ability to create native modules and integrate with Android's Mobile Recording API.
 
 ![mockup.png](mockup.png)
 
